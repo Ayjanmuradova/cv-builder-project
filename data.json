@@ -1,0 +1,59 @@
+{
+    "personalInfo": {
+        "name": "Ayjan Muradova",
+        "title": "Junior Software Developer",
+        "summary": "Motivated and detail-oriented Computer Engineer with experience in database development and international sales and marketing within the defense industry. Skilled in customer communication, business development, and multilingual environments. Fluent in Russian, Turkmen, Turkish, and English. ",
+        "contact": {
+            "email": "ayjanmuradova93@gmail.com",
+            "phone": "(+46) 73486 5607",
+            "linkedin": "linkedin.com/in/ayjanmuradova",
+            "github": "github.com/Ayjanmuradova"
+        }
+    },
+    "experience": [
+        {
+            "jobTitle": "Computer Engineer Intern ",
+            "company": "Nokat IT",
+            "location": "Ashgabat, Turkmenistan",
+            "duration": "2016-2017",
+            "responsibilities": [
+                "Built and optimized databases to improve data storage and management.",
+                "Maintained and troubleshot databases to ensure performance and security.",
+                "Collaborated with development teams to integrate databases into systems",
+                "Conducted testing and quality control for stable and secure database operation."
+            ]
+        },
+        {
+            "jobTitle": "International Sales & Marketing Specialist ",
+            "company": "MAKFARM Agricultural Machinery ",
+            "location": "Konya, Turkey ",
+            "duration": "2018 - 2020",
+            "responsibilities": [
+                "Sales representative for international sales and marketing of defense industry products.",
+                " Identified and developed new business opportunities through market analysis and customer needs.",
+                "Built and maintained strong client relationships through communication and meetings.",
+                "Coordinated with internal teams to ensure smooth order handling, delivery, and customer service."
+            ]
+        }
+    ],
+    "education": [
+        {
+            "degree": "Bachelor's Degree in Programming of Automated Systems and Computer Technologies",
+            "university": "International Turkmen-Turkish University (ITTU) ",
+            "location": "Ashgabat, Turkmenistan",
+            "duration": "2011 - 2015"
+        },
+        {
+            "degree": "Junior Software Developer",
+            "university": "Code2Career",
+            "location": "Göteborg, Sweden",
+            "duration": "2025 - present"
+        }
+    ],
+    "skills": [
+          "HTML", "CSS", "JavaScript","Figma",  "GIT", "GitHub" , "SQL",  "Problem Solving", "Team Collaboration"
+    ],
+    "projects": [
+        
+    ]
+}

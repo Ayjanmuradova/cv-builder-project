@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personalized CV Builder</title>
+    <!-- CDN links for Tailwind CSS and Inter font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Link to your external stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cv-container">
+        <!-- CV Header -->
+        <div id="cv-header" class="header">
+            <!-- Content will be injected here by JavaScript -->
+        </div>
+        
+        <!-- CV Main Content -->
+        <div class="main-content">
+            <!-- Left Column: Personal Info, Contact, Skills -->
+            <div class="left-column">
+                <div id="personal-info">
+                    <h2 class="section-title">Contact</h2>
+                    <!-- Contact info will be injected here -->
+                </div>
+                <div id="skills" class="mt-8">
+                    <h2 class="section-title">Skills</h2>
+                    <!-- Skills will be injected here -->
+                </div>
+            </div>
+
+            <!-- Right Column: Experience, Education, Projects -->
+            <div class="right-column">
+                <div id="experience">
+                    <h2 class="section-title">Work Experience</h2>
+                    <!-- Work experience will be injected here -->
+                </div>
+                <div id="education" class="mt-8">
+                    <h2 class="section-title">Education</h2>
+                    <!-- Education will be injected here -->
+                </div>
+                <div id="projects" class="mt-8">
+                    <h2 class="section-title">Projects</h2>
+                    <!-- Projects will be injected here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Link to your external JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
